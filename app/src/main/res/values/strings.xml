@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">GluCare</string>
+  <string name="ui_label_0" formatted="false">Settings</string>
+  <string name="ui_label_1" formatted="false">Manage your account and preferences.</string>
+  <string name="ui_label_2" formatted="false">Account</string>
+  <string name="ui_label_3" formatted="false">Profile</string>
+  <string name="ui_label_4" formatted="false">Privacy &amp; Security</string>
+  <string name="ui_label_5" formatted="false">Preferences</string>
+  <string name="ui_label_6" formatted="false">Notification</string>
+  <string name="ui_label_7" formatted="false">Notifications</string>
+  <string name="ui_label_8" formatted="false">Language</string>
+  <string name="ui_label_9" formatted="false">Accessibility</string>
+  <string name="ui_label_10" formatted="false">Accessibility Settings</string>
+  <string name="ui_label_11" formatted="false">Other</string>
+  <string name="ui_label_12" formatted="false">About GluCare</string>
+  <string name="ui_label_13" formatted="false">Log Out</string>
+  <string name="ui_label_14" formatted="false">Full Name</string>
+  <string name="ui_label_15" formatted="false">Email Address</string>
+  <string name="ui_label_16" formatted="false">Save Changes</string>
+  <string name="ui_label_17" formatted="false">Save Language</string>
+  <string name="ui_label_18" formatted="false">Home</string>
+  <string name="ui_label_19" formatted="false">Glucose</string>
+  <string name="ui_label_20" formatted="false">Meds</string>
+  <string name="ui_label_21" formatted="false">Meals</string>
+  <string name="ui_label_22" formatted="false">More</string>
+  <string name="ui_label_23" formatted="false">More services</string>
+  <string name="ui_label_24" formatted="false">Activity Tracking</string>
+  <string name="ui_label_25" formatted="false">Reminders</string>
+  <string name="ui_label_26" formatted="false">Medication Schedule</string>
+  <string name="ui_label_27" formatted="false">Medication Reminder</string>
+  <string name="ui_label_28" formatted="false">Health Charts</string>
+  <string name="ui_label_29" formatted="false">Glucose Trends</string>
+  <string name="ui_label_30" formatted="false">Text Size</string>
+  <string name="ui_label_31" formatted="false">Small</string>
+  <string name="ui_label_32" formatted="false">Medium</string>
+  <string name="ui_label_33" formatted="false">Large</string>
+  <string name="ui_label_34" formatted="false">High Contrast</string>
+  <string name="ui_label_35" formatted="false">Large Buttons</string>
+  <string name="ui_label_36" formatted="false">Voice Assistance</string>
+  <string name="ui_label_37" formatted="false">Reduce Motion</string>
+  <string name="ui_label_38" formatted="false">Reset to Default</string>
+  <string name="ui_label_39" formatted="false">Welcome back</string>
+  <string name="ui_label_40" formatted="false">Email</string>
+  <string name="ui_label_41" formatted="false">Password</string>
+  <string name="ui_label_42" formatted="false">Log In</string>
+  <string name="ui_label_43" formatted="false">Sign Up</string>
+  <string name="ui_label_44" formatted="false">Welcome!</string>
+  <string name="ui_label_45" formatted="false">No readings yet</string>
+  <string name="ui_label_46" formatted="false">Glucose History</string>
+  <string name="ui_label_47" formatted="false">Reading Details</string>
+  <string name="ui_label_48" formatted="false">Reading Result</string>
+  <string name="ui_label_49" formatted="false">Done</string>
+  <string name="ui_label_50" formatted="false">View History</string>
+  <string name="ui_label_51" formatted="false">Edit Reading</string>
+  <string name="ui_label_52" formatted="false">Delete Reading</string>
+  <string name="ui_label_53" formatted="false">Save Reading</string>
+  <string name="ui_label_54" formatted="false">Cancel</string>
+  <string name="ui_label_55" formatted="false">Yes</string>
+  <string name="ui_label_56" formatted="false">Week</string>
+  <string name="ui_label_57" formatted="false">Month</string>
+  <string name="ui_label_58" formatted="false">3 Month</string>
+  <string name="ui_label_59" formatted="false">Normal</string>
+  <string name="ui_label_60" formatted="false">High</string>
+  <string name="ui_label_61" formatted="false">Low</string>
+  <string name="ui_label_62" formatted="false">View all</string>
+  <string name="ui_label_63" formatted="false">Today’s Reminders</string>
+  <string name="ui_label_64" formatted="false">💧 Latest Glucose Reading</string>
+  <string name="ui_label_65" formatted="false">💧 Log Glucose</string>
+  <string name="ui_label_66" formatted="false">💊 Medication</string>
+  <string name="ui_label_67" formatted="false">🍴 Meals</string>
+  <string name="ui_label_68" formatted="false">🏃 Activity</string>
+  <string name="ui_label_69" formatted="false">Let\'s keep track of your health today</string>
+  <string name="ui_label_70" formatted="false">Activity Details</string>
+  <string name="ui_label_71" formatted="false">Activity History</string>
+  <string name="ui_label_72" formatted="false">Activity Reminders</string>
+  <string name="ui_label_73" formatted="false">Activity Type</string>
+  <string name="ui_label_74" formatted="false">Add</string>
+  <string name="ui_label_75" formatted="false">Add Activity</string>
+  <string name="ui_label_76" formatted="false">Add Meal</string>
+  <string name="ui_label_77" formatted="false">Add New Dose</string>
+  <string name="ui_label_78" formatted="false">Added from</string>
+  <string name="ui_label_79" formatted="false">Additional notes</string>
+  <string name="ui_label_80" formatted="false">After meal</string>
+  <string name="ui_label_81" formatted="false">Before meal</string>
+  <string name="ui_label_82" formatted="false">Before exercise</string>
+  <string name="ui_label_83" formatted="false">Age</string>
+  <string name="ui_label_84" formatted="false">Back</string>
+  <string name="ui_label_85" formatted="false">Breakfast</string>
+  <string name="ui_label_86" formatted="false">Lunch</string>
+  <string name="ui_label_87" formatted="false">Dinner</string>
+  <string name="ui_label_88" formatted="false">Snack</string>
+  <string name="ui_label_89" formatted="false">Biometric Login</string>
+  <string name="ui_label_90" formatted="false">Blood Glucose Reminders</string>
+  <string name="ui_label_91" formatted="false">Calories Burned</string>
+  <string name="ui_label_92" formatted="false">Check Blood Glucose</string>
+  <string name="ui_label_93" formatted="false">Create an account</string>
+  <string name="ui_label_94" formatted="false">Create your profile</string>
+  <string name="ui_label_95" formatted="false">Date &amp; Time</string>
+  <string name="ui_label_96" formatted="false">Days</string>
+  <string name="ui_label_97" formatted="false">Delete</string>
+  <string name="ui_label_98" formatted="false">Delete reading?</string>
+  <string name="ui_label_99" formatted="false">Dosage</string>
+  <string name="ui_label_100" formatted="false">Dose</string>
+  <string name="ui_label_101" formatted="false">Duration</string>
+  <string name="ui_label_102" formatted="false">Edit Activity</string>
+  <string name="ui_label_103" formatted="false">Edit Meal</string>
+  <string name="ui_label_104" formatted="false">Enter your email</string>
+  <string name="ui_label_105" formatted="false">Enter your full name</string>
+  <string name="ui_label_106" formatted="false">Enter your password</string>
+  <string name="ui_label_107" formatted="false">Every day</string>
+  <string name="ui_label_108" formatted="false">Every week</string>
+  <string name="ui_label_109" formatted="false">Fasting</string>
+  <string name="ui_label_110" formatted="false">Frequency</string>
+  <string name="ui_label_111" formatted="false">Full name</string>
+  <string name="ui_label_112" formatted="false">General Tips</string>
+  <string name="ui_label_113" formatted="false">Get Started</string>
+  <string name="ui_label_114" formatted="false">Glucose Level</string>
+  <string name="ui_label_115" formatted="false">Glucose Trend</string>
+  <string name="ui_label_116" formatted="false">Good morning!</string>
+  <string name="ui_label_117" formatted="false">Great</string>
+  <string name="ui_label_118" formatted="false">Height</string>
+  <string name="ui_label_119" formatted="false">History</string>
+  <string name="ui_label_120" formatted="false">Log Glucose Reading</string>
+  <string name="ui_label_121" formatted="false">Log New Meal</string>
+  <string name="ui_label_122" formatted="false">Logged</string>
+  <string name="ui_label_123" formatted="false">Make the app easier to use for everyone.</string>
+  <string name="ui_label_124" formatted="false">Manual entry</string>
+  <string name="ui_label_125" formatted="false">Meal Description</string>
+  <string name="ui_label_126" formatted="false">Meal Details</string>
+  <string name="ui_label_127" formatted="false">Meal Reminders</string>
+  <string name="ui_label_128" formatted="false">Meals History</string>
+  <string name="ui_label_129" formatted="false">Meals Tracking</string>
+  <string name="ui_label_130" formatted="false">Medication</string>
+  <string name="ui_label_131" formatted="false">Medication Details</string>
+  <string name="ui_label_132" formatted="false">Medication Reminders</string>
+  <string name="ui_label_133" formatted="false">Medication name</string>
+  <string name="ui_label_134" formatted="false">Medication type</string>
+  <string name="ui_label_135" formatted="false">My Medications</string>
+  <string name="ui_label_136" formatted="false">Next</string>
+  <string name="ui_label_137" formatted="false">No notes added.</string>
+  <string name="ui_label_138" formatted="false">No readings for this period</string>
+  <string name="ui_label_139" formatted="false">Note</string>
+  <string name="ui_label_140" formatted="false">Notes (optional)</string>
+  <string name="ui_label_141" formatted="false">Notification Settings</string>
+  <string name="ui_label_142" formatted="false">Once daily</string>
+  <string name="ui_label_143" formatted="false">Twice daily</string>
+  <string name="ui_label_144" formatted="false">Three times daily</string>
+  <string name="ui_label_145" formatted="false">Reading Information</string>
+  <string name="ui_label_146" formatted="false">Recent Activities</string>
+  <string name="ui_label_147" formatted="false">Recent Readings</string>
+  <string name="ui_label_148" formatted="false">Reminder Before</string>
+  <string name="ui_label_149" formatted="false">Reminder Name</string>
+  <string name="ui_label_150" formatted="false">Reminder Time</string>
+  <string name="ui_label_151" formatted="false">Repeat</string>
+  <string name="ui_label_152" formatted="false">Running</string>
+  <string name="ui_label_153" formatted="false">Walking</string>
+  <string name="ui_label_154" formatted="false">Cycling</string>
+  <string name="ui_label_155" formatted="false">Save Activity</string>
+  <string name="ui_label_156" formatted="false">Save Meal</string>
+  <string name="ui_label_157" formatted="false">Save Medication</string>
+  <string name="ui_label_158" formatted="false">Save Reminder</string>
+  <string name="ui_label_159" formatted="false">Schedule</string>
+  <string name="ui_label_160" formatted="false">Search medications</string>
+  <string name="ui_label_161" formatted="false">Share Usage Data</string>
+  <string name="ui_label_162" formatted="false">Sound</string>
+  <string name="ui_label_163" formatted="false">Steps</string>
+  <string name="ui_label_164" formatted="false">Tag</string>
+  <string name="ui_label_165" formatted="false">Tags (optional)</string>
+  <string name="ui_label_166" formatted="false">Taken</string>
+  <string name="ui_label_167" formatted="false">Time</string>
+  <string name="ui_label_168" formatted="false">Today</string>
+  <string name="ui_label_169" formatted="false">Today\'s Activity</string>
+  <string name="ui_label_170" formatted="false">Today\'s Plan</string>
+  <string name="ui_label_171" formatted="false">Type 1</string>
+  <string name="ui_label_172" formatted="false">Type 2</string>
+  <string name="ui_label_173" formatted="false">Gestational</string>
+  <string name="ui_label_174" formatted="false">Weight</string>
+  <string name="ui_label_175" formatted="false">Your health companion</string>
+  <string name="ui_label_176" formatted="false">About the app</string>
+  <string name="ui_label_177" formatted="false">Version 1.0</string>
+  <string name="ui_label_178" formatted="false">GluCare helps you track daily health information in one place.</string>
+  <string name="ui_label_179" formatted="false">University educational project. Not a substitute for professional medical advice.</string>
+  <string name="ui_label_180" formatted="false">Are you sure you want to log out?</string>
+  <string name="ui_label_181" formatted="false">A healthier day starts here. Log in to continue your journey.</string>
+  <string name="ui_label_182" formatted="false">Forgot password?</string>
+  <string name="ui_label_183" formatted="false">Create a password</string>
+  <string name="ui_label_184" formatted="false">Use at least 8 characters.</string>
+  <string name="ui_label_185" formatted="false">No readings for this period. Log a glucose reading to see your chart.</string>
+  <string name="ui_label_186" formatted="false">Saved readings will appear here.</string>
+  <string name="ui_label_187" formatted="false">This removes the reading from your history.</string>
+  <string name="ui_label_188" formatted="false">This reading could not be found.</string>
+  <string name="ui_label_189" formatted="false">Prototype ranges</string>
+  <string name="ui_label_190" formatted="false">OK</string>
+  <string name="ui_label_191" formatted="false">Average</string>
+  <string name="ui_label_192" formatted="false">Lowest</string>
+  <string name="ui_label_193" formatted="false">Highest</string>
+  <string name="ui_label_194" formatted="false">Welcome</string>
+  <string name="ui_label_195" formatted="false">Period</string>
+  <string name="ui_label_196" formatted="false">Morning</string>
+  <string name="ui_label_197" formatted="false">Afternoon</string>
+  <string name="ui_label_198" formatted="false">Evening</string>
+  <string name="ui_label_199" formatted="false">Custom</string>
+  <string name="ui_label_200" formatted="false">Weekdays</string>
+  <string name="ui_label_201" formatted="false">Weekends</string>
+  <string name="ui_label_202" formatted="false">Once</string>
+  <string name="ui_label_203" formatted="false">At time of reminder</string>
+  <string name="ui_label_204" formatted="false">5 minutes before</string>
+  <string name="ui_label_205" formatted="false">10 minutes before</string>
+  <string name="ui_label_206" formatted="false">15 minutes before</string>
+  <string name="ui_label_207" formatted="false">30 minutes before</string>
+  <string name="ui_label_208" formatted="false">+  Add Reminder</string>
+  <string name="ui_label_209" formatted="false">+  Add Activity</string>
+  <string name="ui_label_210" formatted="false">💊 Take Metformin</string>
+  <string name="ui_label_211" formatted="false">💧 Check blood glucose</string>
+  <string name="ui_label_212" formatted="false">💡 Keep tracking your glucose regularly and follow your healthcare plan.</string>
+  <string name="ui_label_213" formatted="false">Read screen aloud</string>
+  <string name="screen_text_215" formatted="false">Care that fits you</string>
+  <string name="screen_text_216" formatted="false">Select your diabetes type so we can tailor your tracking experience.</string>
+  <string name="screen_text_217" formatted="false">Not sure? Choose the type your care team has shared with you. You can change it later.</string>
+  <string name="screen_text_218" formatted="false">›</string>
+  <string name="screen_text_219" formatted="false">←</string>
+  <string name="screen_text_220" formatted="false">💧</string>
+  <string name="screen_text_221" formatted="false">‹</string>
+  <string name="screen_text_222" formatted="false">🔔</string>
+  <string name="screen_text_223" formatted="false">Stay on track!</string>
+  <string name="screen_text_224" formatted="false">Never miss your medication</string>
+  <string name="screen_text_225" formatted="false">◷</string>
+  <string name="screen_text_226" formatted="false">⌄</string>
+  <string name="screen_text_227" formatted="false">🌱</string>
+  <string name="screen_text_228" formatted="false">Keep moving, it\'s good for your health</string>
+  <string name="screen_text_229" formatted="false">View History ›</string>
+  <string name="screen_text_230" formatted="false">☺</string>
+  <string name="screen_text_231" formatted="false">Small steps</string>
+  <string name="screen_text_232" formatted="false">make a big difference!</string>
+  <string name="screen_text_233" formatted="false">  ›</string>
+  <string name="screen_text_234" formatted="false">A few details help us make GluCare feel more like you.</string>
+  <string name="screen_text_235" formatted="false">Grilled Chicken Salad</string>
+  <string name="screen_text_236" formatted="false">1:30 PM - Lunch</string>
+  <string name="screen_text_237" formatted="false">Nutritional Summary</string>
+  <string name="screen_text_238" formatted="false">• Moderate Carbs</string>
+  <string name="screen_text_239" formatted="false">• High Protein</string>
+  <string name="screen_text_240" formatted="false">Glucose Impact</string>
+  <string name="screen_text_241" formatted="false">Related post-meal glucose</string>
+  <string name="screen_text_242" formatted="false">120 mg/dl</string>
+  <string name="screen_text_243" formatted="false">● In range</string>
+  <string name="screen_text_244" formatted="false">Excellent glucose response</string>
+  <string name="screen_text_245" formatted="false">Metformin</string>
+  <string name="screen_text_246" formatted="false">500 mg • Tablet</string>
+  <string name="screen_text_247" formatted="false">For blood glucose control</string>
+  <string name="screen_text_248" formatted="false">Helps lower blood sugar by improving how your body uses insulin.</string>
+  <string name="screen_text_249" formatted="false">Adherence</string>
+  <string name="screen_text_250" formatted="false">80%</string>
+  <string name="screen_text_251" formatted="false">40 of 50 doses taken this month</string>
+  <string name="screen_text_252" formatted="false">✎  Edit</string>
+  <string name="screen_text_253" formatted="false">▢  Delete</string>
+  <string name="screen_text_254" formatted="false">Keep track of your daily doses</string>
+  <string name="screen_text_255" formatted="false">November 2026</string>
+  <string name="screen_text_256" formatted="false">Select a date to view your plan</string>
+  <string name="screen_text_257" formatted="false">▦</string>
+  <string name="screen_text_258" formatted="false">Your scheduled medications</string>
+  <string name="screen_text_259" formatted="false">💊</string>
+  <string name="screen_text_260" formatted="false">♡</string>
+  <string name="screen_text_261" formatted="false">Link dose with glucose reading</string>
+  <string name="screen_text_262" formatted="false">Connect your medication to a glucose record</string>
+  <string name="screen_text_263" formatted="false">+</string>
+  <string name="screen_text_264" formatted="false">Add another dose</string>
+  <string name="screen_text_265" formatted="false">‹ Back</string>
+  <string name="screen_text_266" formatted="false">No meals logged yet.</string>
+  <string name="screen_text_267" formatted="false">View details</string>
+  <string name="screen_text_268" formatted="false">+ Log New Meal</string>
+  <string name="screen_text_269" formatted="false">Meal unavailable</string>
+  <string name="screen_text_270" formatted="false">No linked glucose reading</string>
+  <string name="screen_text_271" formatted="false">No medications added yet.</string>
+  <string name="screen_text_272" formatted="false">+ Add Medication</string>
+  <string name="screen_text_273" formatted="false">Medication unavailable</string>
+  <string name="screen_text_274" formatted="false">Edit Medication</string>
+  <string name="screen_text_275" formatted="false">‹ Previous</string>
+  <string name="screen_text_276" formatted="false">Next ›</string>
+  <string name="screen_text_277" formatted="false">No scheduled doses</string>
+  <string name="screen_text_278" formatted="false">Add a medication first.</string>
+  <string name="screen_text_279" formatted="false">Set reminder</string>
+  <string name="screen_text_280" formatted="false">Your journey to more confident everyday care starts here.</string>
+  <string name="screen_text_281" formatted="false">By signing up, you agree to our Terms of Service and Privacy Policy.</string>
+  <string name="screen_text_282" formatted="false">Already have an account? </string>
+  <string name="screen_text_283" formatted="false">Enter your\nblood glucose level</string>
+  <string name="screen_text_284" formatted="false">120</string>
+  <string name="screen_text_285" formatted="false">mg/dL</string>
+  <string name="screen_text_286" formatted="false">Enter a positive whole number</string>
+  <string name="screen_text_287" formatted="false">Choose a date and time that has already passed.</string>
+  <string name="screen_text_288" formatted="false">e.g. how you felt, what you ate…</string>
+  <string name="screen_text_289" formatted="false">A little guidance. A healthier you.</string>
+  <string name="screen_text_290" formatted="false">YOUR DAILY DIABETES COMPANION</string>
+  <string name="screen_text_291" formatted="false"> mg/dL</string>
+  <string name="screen_text_292" formatted="false">📅  Date &amp; Time</string>
+  <string name="screen_text_293" formatted="false">📝  Notes (optional)</string>
+  <string name="screen_text_294" formatted="false">🗑  Delete Activity</string>
+  <string name="screen_text_295" formatted="false">3 Meals recorded</string>
+  <string name="screen_text_296" formatted="false">Diet goals met</string>
+  <string name="screen_text_297" formatted="false">New to GluCare? </string>
+  <string name="screen_text_298" formatted="false">Manage your diabetes medications</string>
+  <string name="screen_text_299" formatted="false">Medication schedule</string>
+  <string name="screen_text_300" formatted="false">Stay on track with your daily doses</string>
+  <string name="screen_text_301" formatted="false">No active reminders</string>
+  <string name="screen_text_302" formatted="false">0</string>
+  <string name="screen_text_303" formatted="false">Stay on track with your health goals.</string>
+  <string name="screen_text_304" formatted="false">Add Glucose Reminder</string>
+  <string name="screen_text_305" formatted="false">Set a reminder to check your blood glucose.</string>
+  <string name="screen_text_306" formatted="false">Add Diabetes Medication</string>
+  <string name="screen_text_307" formatted="false">Meal Type Selector</string>
+  <string name="screen_text_308" formatted="false">e.g., Oatmeal with berries</string>
+  <string name="screen_text_309" formatted="false">Portion Estimation</string>
+  <string name="screen_text_310" formatted="false">Time Logged</string>
+  <string name="screen_text_311" formatted="false">Current time auto-filled</string>
+  <string name="screen_text_312" formatted="false">🕒  Duration</string>
+  <string name="screen_text_313" formatted="false">30</string>
+  <string name="screen_text_314" formatted="false">min  ›</string>
+  <string name="screen_text_315" formatted="false">🔥  Calories Burned</string>
+  <string name="screen_text_316" formatted="false">kcal  ›</string>
+  <string name="screen_text_317" formatted="false">Evening walk</string>
+  <string name="screen_text_318" formatted="false">Daily Diet Overview</string>
+  <string name="screen_text_319" formatted="false">Balanced Diet</string>
+  <string name="screen_text_320" formatted="false">2 of 3 Logged</string>
+  <string name="screen_text_321" formatted="false">Activity not found</string>
+</resources>

@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ui_label_0" formatted="false">الإعدادات</string>
+  <string name="ui_label_1" formatted="false">إدارة حسابك وتفضيلاتك.</string>
+  <string name="ui_label_2" formatted="false">الحساب</string>
+  <string name="ui_label_3" formatted="false">الملف الشخصي</string>
+  <string name="ui_label_4" formatted="false">الخصوصية والأمان</string>
+  <string name="ui_label_5" formatted="false">التفضيلات</string>
+  <string name="ui_label_6" formatted="false">الإشعارات</string>
+  <string name="ui_label_7" formatted="false">الإشعارات</string>
+  <string name="ui_label_8" formatted="false">اللغة</string>
+  <string name="ui_label_9" formatted="false">إمكانية الوصول</string>
+  <string name="ui_label_10" formatted="false">إعدادات إمكانية الوصول</string>
+  <string name="ui_label_11" formatted="false">أخرى</string>
+  <string name="ui_label_12" formatted="false">عن GluCare</string>
+  <string name="ui_label_13" formatted="false">تسجيل الخروج</string>
+  <string name="ui_label_14" formatted="false">الاسم الكامل</string>
+  <string name="ui_label_15" formatted="false">البريد الإلكتروني</string>
+  <string name="ui_label_16" formatted="false">حفظ التغييرات</string>
+  <string name="ui_label_17" formatted="false">حفظ اللغة</string>
+  <string name="ui_label_18" formatted="false">الرئيسية</string>
+  <string name="ui_label_19" formatted="false">السكر</string>
+  <string name="ui_label_20" formatted="false">الأدوية</string>
+  <string name="ui_label_21" formatted="false">الوجبات</string>
+  <string name="ui_label_22" formatted="false">المزيد</string>
+  <string name="ui_label_23" formatted="false">المزيد من الخدمات</string>
+  <string name="ui_label_24" formatted="false">تتبع النشاط</string>
+  <string name="ui_label_25" formatted="false">التذكيرات</string>
+  <string name="ui_label_26" formatted="false">جدول الأدوية</string>
+  <string name="ui_label_27" formatted="false">تذكير الدواء</string>
+  <string name="ui_label_28" formatted="false">المخططات الصحية</string>
+  <string name="ui_label_29" formatted="false">اتجاهات السكر</string>
+  <string name="ui_label_30" formatted="false">حجم الخط</string>
+  <string name="ui_label_31" formatted="false">صغير</string>
+  <string name="ui_label_32" formatted="false">متوسط</string>
+  <string name="ui_label_33" formatted="false">كبير</string>
+  <string name="ui_label_34" formatted="false">تباين عالٍ</string>
+  <string name="ui_label_35" formatted="false">أزرار كبيرة</string>
+  <string name="ui_label_36" formatted="false">المساعدة الصوتية</string>
+  <string name="ui_label_37" formatted="false">تقليل الحركة</string>
+  <string name="ui_label_38" formatted="false">استعادة الافتراضي</string>
+  <string name="ui_label_39" formatted="false">مرحباً بعودتك</string>
+  <string name="ui_label_40" formatted="false">البريد الإلكتروني</string>
+  <string name="ui_label_41" formatted="false">كلمة المرور</string>
+  <string name="ui_label_42" formatted="false">تسجيل الدخول</string>
+  <string name="ui_label_43" formatted="false">إنشاء حساب</string>
+  <string name="ui_label_44" formatted="false">مرحباً!</string>
+  <string name="ui_label_45" formatted="false">لا توجد قراءات بعد</string>
+  <string name="ui_label_46" formatted="false">سجل السكر</string>
+  <string name="ui_label_47" formatted="false">تفاصيل القراءة</string>
+  <string name="ui_label_48" formatted="false">نتيجة القراءة</string>
+  <string name="ui_label_49" formatted="false">تم</string>
+  <string name="ui_label_50" formatted="false">عرض السجل</string>
+  <string name="ui_label_51" formatted="false">تعديل القراءة</string>
+  <string name="ui_label_52" formatted="false">حذف القراءة</string>
+  <string name="ui_label_53" formatted="false">حفظ القراءة</string>
+  <string name="ui_label_54" formatted="false">إلغاء</string>
+  <string name="ui_label_55" formatted="false">نعم</string>
+  <string name="ui_label_56" formatted="false">أسبوع</string>
+  <string name="ui_label_57" formatted="false">شهر</string>
+  <string name="ui_label_58" formatted="false">٣ أشهر</string>
+  <string name="ui_label_59" formatted="false">طبيعي</string>
+  <string name="ui_label_60" formatted="false">مرتفع</string>
+  <string name="ui_label_61" formatted="false">منخفض</string>
+  <string name="ui_label_62" formatted="false">عرض الكل</string>
+  <string name="ui_label_63" formatted="false">تذكيرات اليوم</string>
+  <string name="ui_label_64" formatted="false">💧 آخر قراءة للسكر</string>
+  <string name="ui_label_65" formatted="false">💧 تسجيل السكر</string>
+  <string name="ui_label_66" formatted="false">💊 الأدوية</string>
+  <string name="ui_label_67" formatted="false">🍴 الوجبات</string>
+  <string name="ui_label_68" formatted="false">🏃 النشاط</string>
+  <string name="ui_label_69" formatted="false">لنتابع صحتك اليوم</string>
+  <string name="ui_label_70" formatted="false">تفاصيل النشاط</string>
+  <string name="ui_label_71" formatted="false">سجل النشاط</string>
+  <string name="ui_label_72" formatted="false">تذكيرات النشاط</string>
+  <string name="ui_label_73" formatted="false">نوع النشاط</string>
+  <string name="ui_label_74" formatted="false">إضافة</string>
+  <string name="ui_label_75" formatted="false">إضافة نشاط</string>
+  <string name="ui_label_76" formatted="false">إضافة وجبة</string>
+  <string name="ui_label_77" formatted="false">إضافة جرعة جديدة</string>
+  <string name="ui_label_78" formatted="false">مصدر الإدخال</string>
+  <string name="ui_label_79" formatted="false">ملاحظات إضافية</string>
+  <string name="ui_label_80" formatted="false">بعد الوجبة</string>
+  <string name="ui_label_81" formatted="false">قبل الوجبة</string>
+  <string name="ui_label_82" formatted="false">قبل التمرين</string>
+  <string name="ui_label_83" formatted="false">العمر</string>
+  <string name="ui_label_84" formatted="false">رجوع</string>
+  <string name="ui_label_85" formatted="false">الإفطار</string>
+  <string name="ui_label_86" formatted="false">الغداء</string>
+  <string name="ui_label_87" formatted="false">العشاء</string>
+  <string name="ui_label_88" formatted="false">وجبة خفيفة</string>
+  <string name="ui_label_89" formatted="false">الدخول بالبصمة</string>
+  <string name="ui_label_90" formatted="false">تذكيرات سكر الدم</string>
+  <string name="ui_label_91" formatted="false">السعرات المحروقة</string>
+  <string name="ui_label_92" formatted="false">فحص سكر الدم</string>
+  <string name="ui_label_93" formatted="false">إنشاء حساب</string>
+  <string name="ui_label_94" formatted="false">إنشاء ملفك الشخصي</string>
+  <string name="ui_label_95" formatted="false">التاريخ والوقت</string>
+  <string name="ui_label_96" formatted="false">الأيام</string>
+  <string name="ui_label_97" formatted="false">حذف</string>
+  <string name="ui_label_98" formatted="false">حذف القراءة؟</string>
+  <string name="ui_label_99" formatted="false">الجرعة</string>
+  <string name="ui_label_100" formatted="false">الجرعة</string>
+  <string name="ui_label_101" formatted="false">المدة</string>
+  <string name="ui_label_102" formatted="false">تعديل النشاط</string>
+  <string name="ui_label_103" formatted="false">تعديل الوجبة</string>
+  <string name="ui_label_104" formatted="false">أدخل بريدك الإلكتروني</string>
+  <string name="ui_label_105" formatted="false">أدخل اسمك الكامل</string>
+  <string name="ui_label_106" formatted="false">أدخل كلمة المرور</string>
+  <string name="ui_label_107" formatted="false">كل يوم</string>
+  <string name="ui_label_108" formatted="false">كل أسبوع</string>
+  <string name="ui_label_109" formatted="false">صائم</string>
+  <string name="ui_label_110" formatted="false">التكرار</string>
+  <string name="ui_label_111" formatted="false">الاسم الكامل</string>
+  <string name="ui_label_112" formatted="false">نصائح عامة</string>
+  <string name="ui_label_113" formatted="false">ابدأ الآن</string>
+  <string name="ui_label_114" formatted="false">مستوى السكر</string>
+  <string name="ui_label_115" formatted="false">اتجاه السكر</string>
+  <string name="ui_label_116" formatted="false">صباح الخير!</string>
+  <string name="ui_label_117" formatted="false">رائع</string>
+  <string name="ui_label_118" formatted="false">الطول</string>
+  <string name="ui_label_119" formatted="false">السجل</string>
+  <string name="ui_label_120" formatted="false">تسجيل قراءة السكر</string>
+  <string name="ui_label_121" formatted="false">تسجيل وجبة جديدة</string>
+  <string name="ui_label_122" formatted="false">تم التسجيل</string>
+  <string name="ui_label_123" formatted="false">اجعل التطبيق أسهل للجميع.</string>
+  <string name="ui_label_124" formatted="false">إدخال يدوي</string>
+  <string name="ui_label_125" formatted="false">وصف الوجبة</string>
+  <string name="ui_label_126" formatted="false">تفاصيل الوجبة</string>
+  <string name="ui_label_127" formatted="false">تذكيرات الوجبات</string>
+  <string name="ui_label_128" formatted="false">سجل الوجبات</string>
+  <string name="ui_label_129" formatted="false">متابعة الوجبات</string>
+  <string name="ui_label_130" formatted="false">الدواء</string>
+  <string name="ui_label_131" formatted="false">تفاصيل الدواء</string>
+  <string name="ui_label_132" formatted="false">تذكيرات الأدوية</string>
+  <string name="ui_label_133" formatted="false">اسم الدواء</string>
+  <string name="ui_label_134" formatted="false">نوع الدواء</string>
+  <string name="ui_label_135" formatted="false">أدويتي</string>
+  <string name="ui_label_136" formatted="false">التالي</string>
+  <string name="ui_label_137" formatted="false">لا توجد ملاحظات.</string>
+  <string name="ui_label_138" formatted="false">لا توجد قراءات لهذه الفترة</string>
+  <string name="ui_label_139" formatted="false">ملاحظة</string>
+  <string name="ui_label_140" formatted="false">ملاحظات (اختياري)</string>
+  <string name="ui_label_141" formatted="false">إعدادات الإشعارات</string>
+  <string name="ui_label_142" formatted="false">مرة يومياً</string>
+  <string name="ui_label_143" formatted="false">مرتين يومياً</string>
+  <string name="ui_label_144" formatted="false">ثلاث مرات يومياً</string>
+  <string name="ui_label_145" formatted="false">معلومات القراءة</string>
+  <string name="ui_label_146" formatted="false">الأنشطة الأخيرة</string>
+  <string name="ui_label_147" formatted="false">القراءات الأخيرة</string>
+  <string name="ui_label_148" formatted="false">التذكير قبل الموعد</string>
+  <string name="ui_label_149" formatted="false">اسم التذكير</string>
+  <string name="ui_label_150" formatted="false">وقت التذكير</string>
+  <string name="ui_label_151" formatted="false">التكرار</string>
+  <string name="ui_label_152" formatted="false">الجري</string>
+  <string name="ui_label_153" formatted="false">المشي</string>
+  <string name="ui_label_154" formatted="false">ركوب الدراجة</string>
+  <string name="ui_label_155" formatted="false">حفظ النشاط</string>
+  <string name="ui_label_156" formatted="false">حفظ الوجبة</string>
+  <string name="ui_label_157" formatted="false">حفظ الدواء</string>
+  <string name="ui_label_158" formatted="false">حفظ التذكير</string>
+  <string name="ui_label_159" formatted="false">الجدول</string>
+  <string name="ui_label_160" formatted="false">البحث عن الأدوية</string>
+  <string name="ui_label_161" formatted="false">مشاركة بيانات الاستخدام</string>
+  <string name="ui_label_162" formatted="false">الصوت</string>
+  <string name="ui_label_163" formatted="false">الخطوات</string>
+  <string name="ui_label_164" formatted="false">التصنيف</string>
+  <string name="ui_label_165" formatted="false">التصنيفات (اختياري)</string>
+  <string name="ui_label_166" formatted="false">تم التناول</string>
+  <string name="ui_label_167" formatted="false">الوقت</string>
+  <string name="ui_label_168" formatted="false">اليوم</string>
+  <string name="ui_label_169" formatted="false">نشاط اليوم</string>
+  <string name="ui_label_170" formatted="false">خطة اليوم</string>
+  <string name="ui_label_171" formatted="false">النوع الأول</string>
+  <string name="ui_label_172" formatted="false">النوع الثاني</string>
+  <string name="ui_label_173" formatted="false">سكري الحمل</string>
+  <string name="ui_label_174" formatted="false">الوزن</string>
+  <string name="ui_label_175" formatted="false">رفيقك الصحي</string>
+  <string name="ui_label_176" formatted="false">عن التطبيق</string>
+  <string name="ui_label_177" formatted="false">الإصدار 1.0</string>
+  <string name="ui_label_178" formatted="false">يساعدك GluCare على متابعة معلوماتك الصحية اليومية في مكان واحد.</string>
+  <string name="ui_label_179" formatted="false">مشروع جامعي تعليمي وليس بديلاً عن المشورة الطبية.</string>
+  <string name="ui_label_180" formatted="false">هل أنت متأكد من تسجيل الخروج؟</string>
+  <string name="ui_label_181" formatted="false">يبدأ يوم أكثر صحة هنا. سجل الدخول لمتابعة رحلتك.</string>
+  <string name="ui_label_182" formatted="false">نسيت كلمة المرور؟</string>
+  <string name="ui_label_183" formatted="false">أنشئ كلمة مرور</string>
+  <string name="ui_label_184" formatted="false">استخدم ٨ أحرف على الأقل.</string>
+  <string name="ui_label_185" formatted="false">لا توجد قراءات لهذه الفترة. سجل قراءة لعرض المخطط.</string>
+  <string name="ui_label_186" formatted="false">ستظهر القراءات المحفوظة هنا.</string>
+  <string name="ui_label_187" formatted="false">سيؤدي هذا إلى حذف القراءة من سجلك.</string>
+  <string name="ui_label_188" formatted="false">لم يتم العثور على القراءة.</string>
+  <string name="ui_label_189" formatted="false">نطاقات النموذج الأولي</string>
+  <string name="ui_label_190" formatted="false">موافق</string>
+  <string name="ui_label_191" formatted="false">المتوسط</string>
+  <string name="ui_label_192" formatted="false">الأدنى</string>
+  <string name="ui_label_193" formatted="false">الأعلى</string>
+  <string name="ui_label_194" formatted="false">مرحباً</string>
+  <string name="ui_label_195" formatted="false">الفترة</string>
+  <string name="ui_label_196" formatted="false">الصباح</string>
+  <string name="ui_label_197" formatted="false">بعد الظهر</string>
+  <string name="ui_label_198" formatted="false">المساء</string>
+  <string name="ui_label_199" formatted="false">مخصص</string>
+  <string name="ui_label_200" formatted="false">أيام العمل</string>
+  <string name="ui_label_201" formatted="false">عطلة نهاية الأسبوع</string>
+  <string name="ui_label_202" formatted="false">مرة واحدة</string>
+  <string name="ui_label_203" formatted="false">في وقت التذكير</string>
+  <string name="ui_label_204" formatted="false">قبل ٥ دقائق</string>
+  <string name="ui_label_205" formatted="false">قبل ١٠ دقائق</string>
+  <string name="ui_label_206" formatted="false">قبل ١٥ دقيقة</string>
+  <string name="ui_label_207" formatted="false">قبل ٣٠ دقيقة</string>
+  <string name="ui_label_208" formatted="false">+ إضافة تذكير</string>
+  <string name="ui_label_209" formatted="false">+ إضافة نشاط</string>
+  <string name="ui_label_210" formatted="false">💊 تناول ميتفورمين</string>
+  <string name="ui_label_211" formatted="false">💧 فحص سكر الدم</string>
+  <string name="ui_label_212" formatted="false">💡 تابع قياسات السكر بانتظام واتبع خطتك الصحية.</string>
+  <string name="ui_label_213" formatted="false">قراءة الشاشة صوتياً</string>
+</resources>
